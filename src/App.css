@@ -1,0 +1,18 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.05), transparent 45%),
+    #000;
+}
+
+.message {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 4rem);
+  letter-spacing: 0.1em;
+  text-transform: lowercase;
+  color: #f5f5f5;
+  text-align: center;
+}
